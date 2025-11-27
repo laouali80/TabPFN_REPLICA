@@ -56,7 +56,11 @@ bash
 Copy code
 python Classification_TabPFN.py
 python Regression_TabPFN.py
-Links
-Paper: https://huggingface.co/papers/2207.01848
-Original Repo: https://github.com/PriorLabs/TabPFN
+
 ```
+
+## Resources
+
+Paper Link: [Hugging Face](https://huggingface.co/papers/2207.01848)
+
+Repository: [Git](https://github.com/PriorLabs/TabPFN)
